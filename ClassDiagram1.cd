@@ -1,0 +1,53 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="CityFleet.Models.Pojazd">
+    <Position X="1.25" Y="1.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAgCAAgEAAAAAAAAAAAABAAAgAAgAAAAAQAgAAAAAUA=</HashCode>
+      <FileName>Models\Pojazd.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CityFleet.Models.PunktMapy">
+    <Position X="3" Y="1" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYAA=</HashCode>
+      <FileName>Models\PunktMapy.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CityFleet.Models.Trasa">
+    <Position X="6.25" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAQAAAAAAAAAAAQAAAAAACEQAAAAAEAAA=</HashCode>
+      <FileName>Models\Trasa.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CityFleet.Models.Zlecenie">
+    <Position X="8.75" Y="0.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAACAAIEAACAABAEBAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Models\Zlecenie.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CityFleet.Controllers.FleetController" Collapsed="true">
+    <Position X="7.75" Y="5.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>ACAoAAAAAAYICAABAQAAMAAAAAAAAAAIAAAAAAgAAAE=</HashCode>
+      <FileName>Controllers\FleetController.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Enum Name="CityFleet.Models.StatusPojazdu">
+    <Position X="4.75" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAgAAAAAAAAAAAAAEAACAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Models\StatusPojazdu.cs</FileName>
+    </TypeIdentifier>
+  </Enum>
+  <Enum Name="CityFleet.Models.StatusZlecenia">
+    <Position X="8.25" Y="3.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAEAAAAAAEAAAAAAAAAEAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Models\Zlecenie.cs</FileName>
+    </TypeIdentifier>
+  </Enum>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>
